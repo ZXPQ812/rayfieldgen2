@@ -1,5 +1,5 @@
 -- either you tried to http spy this or you tried to deobfuscate the script but it only showing the UI loader which is sad lowkey
-
+-- wsp
 -- boi this is rayfield gen2 but just texts changed to syla hub idk what u searching son
 --
 local a local aa,ab,ac,ad,ae,af,ag,ah,ai,aj,ak,al,b,c,d,e,f,g,h,i,j={function()local b,c,d=a(1)local e return(function(
