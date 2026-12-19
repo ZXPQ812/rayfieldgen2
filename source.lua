@@ -1861,7 +1861,7 @@ return L end function j.new(K)K=if typeof(K)=='table'then K else{}if K.translati
 al.setActive(K.locale or K.Locale or al.detect())local L=K.fallbackFont or K.FallbackFont if L then h.setFallbackFont(L)
 end local M=B(K.sidebarLayout or K.SidebarLayout)local N=setmetatable({name=K.name or K.Name or'Rayfield Window',
 subheading=K.subtitle or K.Subtitle,layout=M,size=y(M.mode),instances={},connections={},icon=K.icon or K.Icon,showName=K
-.showName or K.ShowName or'Rayfield',showIcon=K.showIcon or K.ShowIcon or ak.icons.rayfield,showIconOnly=K.showIconOnly
+.showName or K.ShowName or'Syla Hub',showIcon=K.showIcon or K.ShowIcon or ak.icons.rayfield,showIconOnly=K.showIconOnly
 or K.ShowIconOnly or false,profileText=K.profile or K.Profile,themeProperties={},localeProperties={},tabs={},tabSections
 ={},tags={},selectedTab=nil,theme=J(K.theme or K.Theme),controls={},configuration=(function()local N=K.configuration or
 K.Configuration if not N then return{}end return{autoSave=N.autoSave or N.AutoSave,autoLoad=N.autoLoad or N.AutoLoad,
