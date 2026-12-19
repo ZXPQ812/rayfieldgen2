@@ -1,7 +1,9 @@
 -- either you tried to http spy this or you tried to deobfuscate the script but it only showing the UI loader which is sad lowkey
 -- wsp
 -- boi this is rayfield gen2 but just texts changed to syla hub idk what u searching son
---
+-- ik the ui is too tuff but no need to skid you know
+
+
 local a local aa,ab,ac,ad,ae,af,ag,ah,ai,aj,ak,al,b,c,d,e,f,g,h,i,j={function()local b,c,d=a(1)local e return(function(
 ...)local f,g,h,i,j,k=d(c.utility.variables),d(c.utility.image),d(c.utility.locale),d(c.utility.constants),d(c.utility.
 heartbeat),d(c.types)export type Theme=k.Theme export type Custom=k.Custom export type CustomProps=k.CustomProps export
@@ -425,7 +427,7 @@ BackgroundTransparency=1,Size=UDim2.fromOffset(150,20),AnchorPoint=Vector2.new(0
 window.size.Y.Offset/2+15),ZIndex=h.zIndex.drag,Visible=false,Parent=k.window.screenGui})k.dragCosmetic=k.window:Create(
 'Frame',{BackgroundColor3=Color3.fromRGB(255,255,255),AnchorPoint=Vector2.new(0.5,0.5),Position=UDim2.fromScale(0.5,0.3)
 ,ZIndex=h.zIndex.drag,BackgroundTransparency=1,Size=UDim2.fromOffset(0,4),Parent=k.drag})k.window:Create('UICorner',{
-CornerRadius=UDim.new(0,20),Parent=k.dragCosmetic})k.window:CreateGlow(k.dragCosmetic,Color3.fromRGB(255,255,255),10,0.5
+CornerRadius=UDim.new(0,16),Parent=k.dragCosmetic})k.window:CreateGlow(k.dragCosmetic,Color3.fromRGB(255,255,255),10,0.5
 )k.dragInteract=k.window:Create('TextButton',{BackgroundTransparency=1,Size=UDim2.fromScale(1,1),TextTransparency=1,
 ZIndex=h.zIndex.drag,Parent=k.drag})local l,m,n,o=Vector2.zero,(k.window.screenGui)if m and m.IgnoreGuiInset then l=g.
 guiService:GetGuiInset()end local function p()if n.UserInputType==Enum.UserInputType.Touch then local q=n.Position
